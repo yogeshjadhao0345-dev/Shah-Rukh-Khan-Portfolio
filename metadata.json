@@ -1,0 +1,6 @@
+{
+  "name": "Udit Narayan — Musical Portfolio & Playback Archive",
+  "description": "An archival musical portfolio celebrating the life, iconic Bollywood and regional discography, vocal craft, and national honors of Padma Bhushan playback singer Udit Narayan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

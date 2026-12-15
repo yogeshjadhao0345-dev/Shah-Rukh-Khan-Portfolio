@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  /* 60% Neutral Silk & Archival Paper Canvas */
+  --color-silk: #FAF7F2;
+  --color-silk-soft: #F2ECE1;
+  --color-paper: #FFFFFF;
+
+  /* 30% Structural Royal Cinema Indigo Surfaces & Ink */
+  --color-indigo-ink: #171D36;
+  --color-indigo-royal: #212C59;
+  --color-indigo-soft: #EEF1F9;
+  --color-slate-body: #3E455C;
+  --color-slate-muted: #626A82;
+  --color-hairline: rgba(23, 29, 54, 0.11);
+  --color-hairline-strong: rgba(33, 44, 89, 0.22);
+
+  /* 10% High-Intent Focal Accents — Marquee Amber & Cinema Garnet */
+  --color-amber-marquee: #B66D06;
+  --color-amber-bright: #D98A16;
+  --color-amber-tint: #FDF4E3;
+  --color-garnet: #981B38;
+  --color-garnet-tint: #FBECEF;
+
+  /* Typography — Strict 2+1 Rule */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-indigo-ink);
+    background-color: var(--color-silk);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
