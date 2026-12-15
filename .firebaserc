@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "portfolio-246ec"
+  },
+  "targets": {
+    "portfolio-246ec": {
+      "hosting": {
+        "shahrukh-khan-portfolio": [
+          "shahrukh-khan-portfolio"
+        ]
+      }
+    }
+  }
+}
